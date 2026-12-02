@@ -326,8 +326,10 @@ SMALLER SCREEN
   }
   .hero {
     flex-direction: column;
+    padding: 24px;
   }
   .hero__img--wrapper {
+    width: 100%;
     max-width: 500px;
   }
   .hero__description {
